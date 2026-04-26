@@ -35,7 +35,7 @@ The objectives are to:
 | [Security](security/) | Protecting systems and data: cryptography, authentication, and common vulnerabilities | Planned |
 | [Programming Concepts](programming-concepts/) | Language-independent foundations: memory, concurrency, type systems, and paradigms | Planned |
 
-**Networking** is the first category in development. See its [learning roadmap](networking/README.md#learning-roadmap) for the planned topics.
+**Networking** is the first category in development. Start with its [learning roadmap](networking/README.md#learning-roadmap), or go straight to the first document: [What Is a Computer Network?](networking/fundamentals/what-is-a-computer-network.md)
 
 ## Documentation Principles
 
