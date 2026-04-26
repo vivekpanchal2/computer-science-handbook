@@ -1,0 +1,113 @@
+# Networking
+
+[Engineering Notes](../README.md) › Networking
+
+How data moves from one machine to another: how devices are identified, how they find each other, which protocols they speak, and how billions of independent networks combine into the internet.
+
+Networking underpins almost everything else in this repository. Backend services talk over TCP and HTTP, databases replicate across networks, distributed systems are shaped by latency and partial failure, and many security problems are network problems. Learning the fundamentals here makes those topics much easier.
+
+## Contents
+
+- [Learning Roadmap](#learning-roadmap)
+- [Topics by Section](#topics-by-section)
+- [Prerequisites](#prerequisites)
+- [Tools Used in This Series](#tools-used-in-this-series)
+
+## Learning Roadmap
+
+The topics build on each other. Read them in this order if you are new to networking:
+
+```mermaid
+flowchart TD
+    A["1. Computer networks"] --> B["2. IP addresses"]
+    B --> C["3. MAC addresses"]
+    C --> D["4. Ports"]
+    D --> E["5. OSI model"]
+    E --> F["6. TCP/IP model"]
+    F --> G["7. IPv4 vs IPv6"]
+    G --> H["8. Public vs private IPs"]
+    H --> I["9. Subnetting"]
+    I --> J["10. DHCP"]
+    J --> K["11. TCP vs UDP"]
+    K --> L["12. DNS"]
+    L --> M["13. HTTP vs HTTPS"]
+    M --> N["14. Routers and switches"]
+    N --> O["15. How the internet works"]
+
+```
+
+All topics in this roadmap are planned.
+
+| # | Topic | Section | What you will learn | Status |
+| --- | --- | --- | --- | --- |
+| 1 | What Is a Computer Network? | Fundamentals | What networks are made of, packet switching, encapsulation, and network types | Planned |
+| 2 | What Is an IP Address? | Fundamentals | IPv4 and IPv6 structure, prefixes, special ranges, and how hosts and routers use addresses | Planned |
+| 3 | What Is a MAC Address? | Fundamentals | Hardware addressing and delivery inside a local network | Planned |
+| 4 | What Is a Port? | Fundamentals | How one machine runs many network services at once | Planned |
+| 5 | OSI Model | Architecture | The seven-layer reference model and what each layer does | Planned |
+| 6 | TCP/IP Model | Protocols | The four-layer model the internet actually uses | Planned |
+| 7 | IPv4 vs IPv6 | Addressing | Why IPv6 exists and how the two versions differ | Planned |
+| 8 | Public vs Private IP | Addressing | Private ranges, NAT, and carrier-grade NAT | Planned |
+| 9 | Subnetting | Addressing | CIDR, subnet masks, and calculating address ranges | Planned |
+| 10 | DHCP | Addressing | How devices get an address automatically | Planned |
+| 11 | TCP vs UDP | Protocols | Reliable streams versus lightweight datagrams | Planned |
+| 12 | DNS | Protocols | How names like `example.com` become IP addresses | Planned |
+| 13 | HTTP vs HTTPS | Protocols | The web's protocol and how TLS secures it | Planned |
+| 14 | Routers and Switches | Architecture | How traffic is forwarded inside and between networks | Planned |
+| 15 | How the Internet Works | Architecture | ISPs, autonomous systems, BGP, and the path of a request | Planned |
+
+## Topics by Section
+
+### [Fundamentals](fundamentals/)
+
+The building blocks: what a network is and how devices and applications are identified on it.
+
+- What Is a Computer Network? (planned)
+- What Is an IP Address? (planned)
+- What Is a MAC Address? (planned)
+- What Is a Port? (planned)
+
+### Protocols
+
+The rules that devices follow to exchange data.
+
+- TCP/IP Model (planned)
+- TCP vs UDP (planned)
+- HTTP vs HTTPS (planned)
+- DNS (planned)
+
+### Addressing
+
+How addresses are structured, allocated, and assigned.
+
+- IPv4 vs IPv6 (planned)
+- Public vs Private IP (planned)
+- Subnetting (planned)
+- DHCP (planned)
+
+### Architecture
+
+How networks are structured, from layered models to the global internet.
+
+- OSI Model (planned)
+- Routers and Switches (planned)
+- How the Internet Works (planned)
+
+## Prerequisites
+
+None. The series starts from first principles. Some familiarity with the command line helps, because documents include commands you can run on your own machine.
+
+## Tools Used in This Series
+
+Documents use standard tools that ship with most operating systems:
+
+| Purpose | Linux | macOS | Windows |
+| --- | --- | --- | --- |
+| Show interfaces and addresses | `ip addr` | `ifconfig` | `ipconfig` |
+| Show the routing table | `ip route` | `netstat -rn` | `route print` |
+| Test reachability | `ping` | `ping` | `ping` |
+| Trace the path to a host | `traceroute` | `traceroute` | `tracert` |
+| Show the neighbor (ARP) cache | `ip neigh` | `arp -a` | `arp -a` |
+
+> [!NOTE]
+> On some minimal Linux distributions, `traceroute` is not installed by default. Install it with your package manager, or use `tracepath`, which is often preinstalled.

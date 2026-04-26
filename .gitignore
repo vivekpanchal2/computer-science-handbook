@@ -1,0 +1,33 @@
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Local tooling (for example, running a Markdown linter with npx)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Scratch files and exported previews
+*.tmp
+*.bak
+*.log
+/drafts/
+/exports/
+
+# Personal local files
+*.local.md
