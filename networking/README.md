@@ -35,7 +35,7 @@ flowchart TD
     N --> O["15. How the internet works"]
 
     classDef available fill:#d4edda,stroke:#28a745,color:#155724
-    class A available
+    class A,B available
 ```
 
 Green topics are available. The rest are planned.
@@ -43,7 +43,7 @@ Green topics are available. The rest are planned.
 | # | Topic | Section | What you will learn | Status |
 | --- | --- | --- | --- | --- |
 | 1 | [What Is a Computer Network?](fundamentals/what-is-a-computer-network.md) | Fundamentals | What networks are made of, packet switching, encapsulation, and network types | ✅ Available |
-| 2 | What Is an IP Address? | Fundamentals | IPv4 and IPv6 structure, prefixes, special ranges, and how hosts and routers use addresses | Planned |
+| 2 | [What Is an IP Address?](fundamentals/what-is-an-ip-address.md) | Fundamentals | IPv4 and IPv6 structure, prefixes, special ranges, and how hosts and routers use addresses | ✅ Available |
 | 3 | What Is a MAC Address? | Fundamentals | Hardware addressing and delivery inside a local network | Planned |
 | 4 | What Is a Port? | Fundamentals | How one machine runs many network services at once | Planned |
 | 5 | OSI Model | Architecture | The seven-layer reference model and what each layer does | Planned |
@@ -65,7 +65,7 @@ Green topics are available. The rest are planned.
 The building blocks: what a network is and how devices and applications are identified on it.
 
 - [What Is a Computer Network?](fundamentals/what-is-a-computer-network.md)
-- What Is an IP Address? (planned)
+- [What Is an IP Address?](fundamentals/what-is-an-ip-address.md)
 - What Is a MAC Address? (planned)
 - What Is a Port? (planned)
 

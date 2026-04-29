@@ -94,7 +94,7 @@ To deliver data, a network needs to know where it is going. Networks use several
 | IP address | A network interface across interconnected networks | End to end, across the internet | `192.168.1.42` or `2001:db8::42` |
 | Port number | An application or service on a host | One host | `443` (HTTPS) |
 
-The IP address document (planned) explains why the network needs both MAC and IP addresses.
+The [IP address document](what-is-an-ip-address.md) explains why the network needs both MAC and IP addresses.
 
 ## How a Network Works
 
@@ -181,7 +181,7 @@ Here is what happens, in outline, when the laptop above sends a packet to a serv
 6. **Each router along the path repeats step 5** until the packet reaches the destination network.
 7. **The destination host decapsulates the packet** layer by layer and hands the data to the right application, identified by the port number.
 
-The IP address document (planned) walks through this process in detail, including how addresses change and stay the same at each hop.
+The [IP address document](what-is-an-ip-address.md#how-hosts-and-routers-use-ip-addresses) walks through this process in detail, including how addresses change and stay the same at each hop.
 
 ## Measuring Network Performance
 
@@ -501,7 +501,7 @@ Data is split into packets that are forwarded independently. TCP presents a cont
 
 ## Related Concepts
 
-- What Is an IP Address? (planned): how hosts are identified across networks (next in this series)
+- [What Is an IP Address?](what-is-an-ip-address.md): how hosts are identified across networks (next in this series)
 - What Is a MAC Address? (planned): addressing within a local network
 - What Is a Port? (planned): how traffic reaches the right application
 - OSI Model and TCP/IP Model (planned): the layered models in detail
@@ -520,4 +520,4 @@ Data is split into packets that are forwarded independently. TCP presents a cont
 
 ---
 
-**Next:** What Is an IP Address? (planned)
+**Next:** [What Is an IP Address?](what-is-an-ip-address.md)
