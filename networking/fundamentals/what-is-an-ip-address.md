@@ -597,7 +597,7 @@ The source field is written by the sender and is not authenticated by IP itself,
 ## Related Concepts
 
 - [What Is a Computer Network?](what-is-a-computer-network.md): nodes, links, layering, and packet switching (previous in this series)
-- What Is a MAC Address? (planned): link-layer addressing and ARP
+- [What Is a MAC Address?](what-is-a-mac-address.md): link-layer addressing and ARP
 - What Is a Port? (planned): addressing applications within a host
 - IPv4 vs IPv6 (planned): the two versions compared in depth
 - Public vs Private IP (planned): NAT and carrier-grade NAT
@@ -634,4 +634,4 @@ The source field is written by the sender and is not authenticated by IP itself,
 
 ---
 
-**Previous:** [What Is a Computer Network?](what-is-a-computer-network.md) · **Next:** What Is a MAC Address? (planned)
+**Previous:** [What Is a Computer Network?](what-is-a-computer-network.md) · **Next:** [What Is a MAC Address?](what-is-a-mac-address.md)
