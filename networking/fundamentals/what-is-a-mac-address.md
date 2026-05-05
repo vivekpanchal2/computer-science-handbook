@@ -326,7 +326,7 @@ Some IPv6 interface identifiers were derived from the MAC address, but most mode
 ## Related Concepts
 
 - [What Is an IP Address?](what-is-an-ip-address.md): the end-to-end address that MAC addresses complement (previous in this series)
-- What Is a Port? (planned): addressing applications on a host (next in this series)
+- [What Is a Port?](what-is-a-port.md): addressing applications on a host (next in this series)
 - Routers and Switches (planned): how forwarding devices use MAC and IP addresses
 - DHCP (planned): how a device uses its MAC address to obtain an IP address
 - OSI Model (planned): where the data link layer fits
@@ -342,4 +342,4 @@ Some IPv6 interface identifiers were derived from the MAC address, but most mode
 
 ---
 
-**Previous:** [What Is an IP Address?](what-is-an-ip-address.md) · **Next:** What Is a Port? (planned)
+**Previous:** [What Is an IP Address?](what-is-an-ip-address.md) · **Next:** [What Is a Port?](what-is-a-port.md)

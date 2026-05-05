@@ -503,7 +503,7 @@ Data is split into packets that are forwarded independently. TCP presents a cont
 
 - [What Is an IP Address?](what-is-an-ip-address.md): how hosts are identified across networks (next in this series)
 - [What Is a MAC Address?](what-is-a-mac-address.md): addressing within a local network
-- What Is a Port? (planned): how traffic reaches the right application
+- [What Is a Port?](what-is-a-port.md): how traffic reaches the right application
 - OSI Model and TCP/IP Model (planned): the layered models in detail
 - Routers and Switches (planned): how forwarding devices work internally
 - How the Internet Works (planned): ISPs, autonomous systems, and BGP
