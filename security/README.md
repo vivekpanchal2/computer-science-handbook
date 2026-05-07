@@ -8,36 +8,51 @@ Security is a property of the whole system, not a feature added at the end. The 
 
 ## Status
 
-**Planned.** No documents have been written yet. The topics below show the intended scope; contributions are welcome. See [CONTRIBUTING.md](../CONTRIBUTING.md).
+**In progress.** One note is available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
 
-## Planned Topics
+## Learning Roadmap
+
+| # | Topic | Section |
+| --- | --- | --- |
+| 1 | [Symmetric vs Asymmetric Encryption](cryptography/symmetric-vs-asymmetric-encryption.md) | Cryptography |
+| 2 | Hashing and Password Storage (planned) | Cryptography |
+| 3 | Digital Signatures and Certificates (planned) | Cryptography |
+| 4 | How TLS Works (planned) | Cryptography |
+| 5 | Authentication Factors and MFA (planned) | Identity and Access |
+| 6 | Principle of Least Privilege (planned) | Identity and Access |
+| 7 | Secrets Management (planned) | Identity and Access |
+| 8 | Firewalls (planned) | Network Security |
+| 9 | VPNs (planned) | Network Security |
+| 10 | Same-Origin Policy and CORS (planned) | Web Application Security |
+
+## Topics by Section
 
 ### Cryptography
 
-- Symmetric vs asymmetric encryption
-- Hashing and password storage
-- Digital signatures and certificates
-- How TLS works
+- [Symmetric vs Asymmetric Encryption](cryptography/symmetric-vs-asymmetric-encryption.md)
+- Hashing and Password Storage (planned)
+- Digital Signatures and Certificates (planned)
+- How TLS Works (planned)
 
 ### Identity and access
 
-- Authentication factors and MFA
-- Principle of least privilege
-- Secrets management
+- Authentication Factors and MFA (planned)
+- Principle of Least Privilege (planned)
+- Secrets Management (planned)
 
 ### Web application security
 
-- Injection attacks and SQL injection
-- Cross-site scripting (XSS)
-- Cross-site request forgery (CSRF)
-- Same-origin policy and CORS
-- The OWASP Top 10
+- Injection attacks and SQL injection (planned)
+- Cross-site scripting (XSS) (planned)
+- Cross-site request forgery (CSRF) (planned)
+- Same-Origin Policy and CORS (planned)
+- The OWASP Top 10 (planned)
 
 ### Network security
 
-- Firewalls
-- VPNs
-- Denial-of-service attacks and mitigation
+- Firewalls (planned)
+- VPNs (planned)
+- Denial-of-service attacks and mitigation (planned)
 
 ## Recommended Background
 

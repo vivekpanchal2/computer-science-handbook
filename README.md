@@ -32,7 +32,7 @@ The objectives are to:
 | [System Design](system-design/) | Designing large-scale systems: scalability, availability, and trade-offs | Planned |
 | [Software Architecture](software-architecture/) | Structuring software: architectural styles, patterns, and design principles | Planned |
 | [DevOps](devops/) | Building, shipping, and running software: CI/CD, containers, and observability | Planned |
-| [Security](security/) | Protecting systems and data: cryptography, authentication, and common vulnerabilities | Planned |
+| [Security](security/) | Protecting systems and data: cryptography, authentication, and common vulnerabilities | In progress |
 | [Programming Concepts](programming-concepts/) | Language-independent foundations: memory, concurrency, type systems, and paradigms | Planned |
 
 **Networking** is the first fully documented category. Start with its [learning roadmap](networking/README.md#learning-roadmap), or go straight to the first document: [What Is a Computer Network?](networking/fundamentals/what-is-a-computer-network.md)
