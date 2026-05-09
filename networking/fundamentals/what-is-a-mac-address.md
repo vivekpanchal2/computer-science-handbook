@@ -329,7 +329,7 @@ Some IPv6 interface identifiers were derived from the MAC address, but most mode
 - [What Is a Port?](what-is-a-port.md): addressing applications on a host (next in this series)
 - Routers and Switches (planned): how forwarding devices use MAC and IP addresses
 - DHCP (planned): how a device uses its MAC address to obtain an IP address
-- OSI Model (planned): where the data link layer fits
+- [OSI Model](../architecture/osi-model.md): where the data link layer fits
 
 ## References and Further Reading
 

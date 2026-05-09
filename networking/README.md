@@ -35,7 +35,7 @@ flowchart TD
     N --> O["15. How the internet works"]
 
     classDef available fill:#d4edda,stroke:#28a745,color:#155724
-    class A,B,C,D available
+    class A,B,C,D,E available
 ```
 
 Green topics are available. The rest are planned.
@@ -46,7 +46,7 @@ Green topics are available. The rest are planned.
 | 2 | [What Is an IP Address?](fundamentals/what-is-an-ip-address.md) | Fundamentals | IPv4 and IPv6 structure, prefixes, special ranges, and how hosts and routers use addresses | ✅ Available |
 | 3 | [What Is a MAC Address?](fundamentals/what-is-a-mac-address.md) | Fundamentals | Hardware addressing and delivery inside a local network | ✅ Available |
 | 4 | [What Is a Port?](fundamentals/what-is-a-port.md) | Fundamentals | How one machine runs many network services at once | ✅ Available |
-| 5 | OSI Model | Architecture | The seven-layer reference model and what each layer does | Planned |
+| 5 | [OSI Model](architecture/osi-model.md) | Architecture | The seven-layer reference model and what each layer does | ✅ Available |
 | 6 | TCP/IP Model | Protocols | The four-layer model the internet actually uses | Planned |
 | 7 | IPv4 vs IPv6 | Addressing | Why IPv6 exists and how the two versions differ | Planned |
 | 8 | Public vs Private IP | Addressing | Private ranges, NAT, and carrier-grade NAT | Planned |
@@ -91,7 +91,7 @@ How addresses are structured, allocated, and assigned.
 
 How networks are structured, from layered models to the global internet.
 
-- OSI Model (planned)
+- [OSI Model](architecture/osi-model.md)
 - Routers and Switches (planned)
 - How the Internet Works (planned)
 

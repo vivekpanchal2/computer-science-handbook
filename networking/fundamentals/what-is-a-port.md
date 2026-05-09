@@ -277,7 +277,7 @@ TCP and UDP have separate port spaces.
 ## Related Concepts
 
 - [What Is a MAC Address?](what-is-a-mac-address.md): local network addressing (previous in this series)
-- OSI Model (planned): the layered model, where ports belong to the transport layer (next in this series)
+- [OSI Model](../architecture/osi-model.md): the layered model, where ports belong to the transport layer (next in this series)
 - TCP vs UDP (planned): the two transport protocols that use ports
 - Public vs Private IP (planned): how NAT uses ports to share one public address
 - [What Is an IP Address?](what-is-an-ip-address.md#a-development-server-bound-to-the-wrong-address): binding to `127.0.0.1` versus `0.0.0.0`
@@ -293,4 +293,4 @@ TCP and UDP have separate port spaces.
 
 ---
 
-**Previous:** [What Is a MAC Address?](what-is-a-mac-address.md) · **Next:** OSI Model (planned)
+**Previous:** [What Is a MAC Address?](what-is-a-mac-address.md) · **Next:** [OSI Model](../architecture/osi-model.md)
