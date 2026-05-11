@@ -8,14 +8,14 @@ Security is a property of the whole system, not a feature added at the end. The 
 
 ## Status
 
-**In progress.** One note is available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
+**In progress.** Two notes are available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
 
 ## Learning Roadmap
 
 | # | Topic | Section |
 | --- | --- | --- |
 | 1 | [Symmetric vs Asymmetric Encryption](cryptography/symmetric-vs-asymmetric-encryption.md) | Cryptography |
-| 2 | Hashing and Password Storage (planned) | Cryptography |
+| 2 | [Hashing and Password Storage](cryptography/hashing-and-password-storage.md) | Cryptography |
 | 3 | Digital Signatures and Certificates (planned) | Cryptography |
 | 4 | How TLS Works (planned) | Cryptography |
 | 5 | Authentication Factors and MFA (planned) | Identity and Access |
@@ -30,7 +30,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 ### Cryptography
 
 - [Symmetric vs Asymmetric Encryption](cryptography/symmetric-vs-asymmetric-encryption.md)
-- Hashing and Password Storage (planned)
+- [Hashing and Password Storage](cryptography/hashing-and-password-storage.md)
 - Digital Signatures and Certificates (planned)
 - How TLS Works (planned)
 

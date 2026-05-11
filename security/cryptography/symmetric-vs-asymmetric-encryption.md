@@ -86,4 +86,4 @@ example record
 
 ---
 
-[Security roadmap](../README.md#learning-roadmap) · **Next:** Hashing and Password Storage (planned)
+[Security roadmap](../README.md#learning-roadmap) · **Next:** [Hashing and Password Storage](hashing-and-password-storage.md)
