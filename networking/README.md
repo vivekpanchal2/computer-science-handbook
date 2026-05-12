@@ -35,7 +35,7 @@ flowchart TD
     N --> O["15. How the internet works"]
 
     classDef available fill:#d4edda,stroke:#28a745,color:#155724
-    class A,B,C,D,E available
+    class A,B,C,D,E,F available
 ```
 
 Green topics are available. The rest are planned.
@@ -47,7 +47,7 @@ Green topics are available. The rest are planned.
 | 3 | [What Is a MAC Address?](fundamentals/what-is-a-mac-address.md) | Fundamentals | Hardware addressing and delivery inside a local network | ✅ Available |
 | 4 | [What Is a Port?](fundamentals/what-is-a-port.md) | Fundamentals | How one machine runs many network services at once | ✅ Available |
 | 5 | [OSI Model](architecture/osi-model.md) | Architecture | The seven-layer reference model and what each layer does | ✅ Available |
-| 6 | TCP/IP Model | Protocols | The four-layer model the internet actually uses | Planned |
+| 6 | [TCP/IP Model](protocols/tcp-ip-model.md) | Protocols | The four-layer model the internet actually uses | ✅ Available |
 | 7 | IPv4 vs IPv6 | Addressing | Why IPv6 exists and how the two versions differ | Planned |
 | 8 | Public vs Private IP | Addressing | Private ranges, NAT, and carrier-grade NAT | Planned |
 | 9 | Subnetting | Addressing | CIDR, subnet masks, and calculating address ranges | Planned |
@@ -73,7 +73,7 @@ The building blocks: what a network is and how devices and applications are iden
 
 The rules that devices follow to exchange data.
 
-- TCP/IP Model (planned)
+- [TCP/IP Model](protocols/tcp-ip-model.md)
 - TCP vs UDP (planned)
 - HTTP vs HTTPS (planned)
 - DNS (planned)

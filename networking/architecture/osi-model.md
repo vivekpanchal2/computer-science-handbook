@@ -23,7 +23,7 @@
 
 Engineers constantly describe things by layer: a "Layer 2 switch", a "Layer 7 load balancer", "a Layer 3 problem". Those numbers come from the OSI model.
 
-The OSI model is a **reference model**: a shared vocabulary for describing what a network has to do, split into seven well-defined responsibilities. The internet does not run OSI protocols; it runs the TCP/IP suite, described in the TCP/IP model (planned). But the OSI model remains the standard way to reason about and discuss networks.
+The OSI model is a **reference model**: a shared vocabulary for describing what a network has to do, split into seven well-defined responsibilities. The internet does not run OSI protocols; it runs the TCP/IP suite, described in the [TCP/IP model](../protocols/tcp-ip-model.md). But the OSI model remains the standard way to reason about and discuss networks.
 
 ## Why Does the OSI Model Exist?
 
@@ -161,7 +161,7 @@ Each layer's header is read only by the **same layer** on the other side. The tr
 | Developed | Model first, then protocols | Protocols first, then a model describing them |
 | Used for | Vocabulary, teaching, troubleshooting | Running the actual internet |
 
-The TCP/IP model (planned) document covers the internet's architecture in detail.
+The [TCP/IP model](../protocols/tcp-ip-model.md) document covers the internet's architecture in detail.
 
 ## Using the OSI Model in Practice
 
@@ -239,7 +239,7 @@ Intermediate devices only process the layers they need: switches up to Layer 2, 
 ## Related Concepts
 
 - [What Is a Port?](../fundamentals/what-is-a-port.md): addressing at the transport layer (previous in this series)
-- TCP/IP Model (planned): the four-layer architecture the internet actually uses (next in this series)
+- [TCP/IP Model](../protocols/tcp-ip-model.md): the four-layer architecture the internet actually uses (next in this series)
 - [What Is a Computer Network?](../fundamentals/what-is-a-computer-network.md#layering-dividing-the-problem): layering and encapsulation from first principles
 - Routers and Switches (planned): Layer 2 and Layer 3 devices in depth
 
@@ -253,4 +253,4 @@ Intermediate devices only process the layers they need: switches up to Layer 2, 
 
 ---
 
-**Previous:** [What Is a Port?](../fundamentals/what-is-a-port.md) · **Next:** TCP/IP Model (planned)
+**Previous:** [What Is a Port?](../fundamentals/what-is-a-port.md) · **Next:** [TCP/IP Model](../protocols/tcp-ip-model.md)

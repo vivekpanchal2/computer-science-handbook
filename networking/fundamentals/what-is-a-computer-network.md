@@ -115,7 +115,7 @@ Networks handle this complexity with **layering**. Each layer solves one problem
 Because the layers are independent, a web browser works the same way whether the laptop is on Wi-Fi, Ethernet, or a cellular connection. Only the lower layers change.
 
 > [!NOTE]
-> The five-layer view above is a common teaching model. The formal TCP/IP model (planned) merges link and physical into one layer, and the seven-layer [OSI model](../architecture/osi-model.md) splits the application layer further. All three describe the same underlying idea.
+> The five-layer view above is a common teaching model. The formal [TCP/IP model](../protocols/tcp-ip-model.md) merges link and physical into one layer, and the seven-layer [OSI model](../architecture/osi-model.md) splits the application layer further. All three describe the same underlying idea.
 
 ### Encapsulation: wrapping data for each layer
 
@@ -504,7 +504,7 @@ Data is split into packets that are forwarded independently. TCP presents a cont
 - [What Is an IP Address?](what-is-an-ip-address.md): how hosts are identified across networks (next in this series)
 - [What Is a MAC Address?](what-is-a-mac-address.md): addressing within a local network
 - [What Is a Port?](what-is-a-port.md): how traffic reaches the right application
-- [OSI Model](../architecture/osi-model.md) and TCP/IP Model (planned): the layered models in detail
+- [OSI Model](../architecture/osi-model.md) and [TCP/IP Model](../protocols/tcp-ip-model.md): the layered models in detail
 - Routers and Switches (planned): how forwarding devices work internally
 - How the Internet Works (planned): ISPs, autonomous systems, and BGP
 
