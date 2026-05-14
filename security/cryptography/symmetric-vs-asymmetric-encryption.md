@@ -75,7 +75,7 @@ example record
 
 ## Related Concepts
 
-- Digital Signatures and Certificates (planned) explains how a public key can verify identity and integrity.
+- [Digital Signatures and Certificates](digital-signatures-and-certificates.md) explains how a public key can verify identity and integrity.
 - [HTTP vs HTTPS](../../networking/protocols/http-vs-https.md) shows where these operations appear in a web connection.
 
 ## References and Further Reading

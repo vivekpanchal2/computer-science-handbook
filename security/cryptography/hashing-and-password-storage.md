@@ -80,4 +80,4 @@ Different password: false
 
 ---
 
-**Previous:** [Symmetric vs Asymmetric Encryption](symmetric-vs-asymmetric-encryption.md) · **Next:** Digital Signatures and Certificates (planned)
+**Previous:** [Symmetric vs Asymmetric Encryption](symmetric-vs-asymmetric-encryption.md) · **Next:** [Digital Signatures and Certificates](digital-signatures-and-certificates.md)
