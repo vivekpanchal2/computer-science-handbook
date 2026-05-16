@@ -115,7 +115,7 @@ ARP, which maps IPv4 addresses to MAC addresses, is usually placed here, althoug
 
 ### Internet layer
 
-The internet layer moves **packets** from the source host to the destination host, across any number of networks. Its central protocol is IP, in two versions, IPv4 and IPv6 (planned). Every router on the path runs this layer.
+The internet layer moves **packets** from the source host to the destination host, across any number of networks. Its central protocol is IP, in two versions, [IPv4 and IPv6](../addressing/ipv4-vs-ipv6.md). Every router on the path runs this layer.
 
 **ICMP** (Internet Control Message Protocol) also belongs here. It carries error and diagnostic messages, such as "destination unreachable" and "time exceeded", and it is what `ping` and `traceroute` use.
 
@@ -277,7 +277,7 @@ DNS, video calls, online games, and HTTP/3 all rely on UDP, as explained in TCP 
 ## Related Concepts
 
 - [OSI Model](../architecture/osi-model.md): the seven-layer reference model (previous in this series)
-- IPv4 vs IPv6 (planned): the two versions of the internet layer (next in this series)
+- [IPv4 vs IPv6](../addressing/ipv4-vs-ipv6.md): the two versions of the internet layer (next in this series)
 - TCP vs UDP (planned): the transport layer in depth
 - How the Internet Works (planned): the suite operating at global scale
 
@@ -293,4 +293,4 @@ DNS, video calls, online games, and HTTP/3 all rely on UDP, as explained in TCP 
 
 ---
 
-**Previous:** [OSI Model](../architecture/osi-model.md) · **Next:** IPv4 vs IPv6 (planned)
+**Previous:** [OSI Model](../architecture/osi-model.md) · **Next:** [IPv4 vs IPv6](../addressing/ipv4-vs-ipv6.md)

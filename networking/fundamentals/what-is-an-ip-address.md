@@ -240,7 +240,7 @@ The diagram compresses the internet into a single ISP router. In reality a path 
 | Addresses per interface | Usually one | Usually several (link-local, global, temporary) |
 | NAT | Very common | Usually unnecessary |
 
-The two versions cannot communicate directly: a host that only has an IPv4 address cannot exchange packets with an IPv6-only host without a translation mechanism. Most networks today run both, which is called **dual stack**. The differences are covered in IPv4 vs IPv6 (planned).
+The two versions cannot communicate directly: a host that only has an IPv4 address cannot exchange packets with an IPv6-only host without a translation mechanism. Most networks today run both, which is called **dual stack**. The differences are covered in [IPv4 vs IPv6](../addressing/ipv4-vs-ipv6.md).
 
 ### Public and private addresses
 
@@ -599,7 +599,7 @@ The source field is written by the sender and is not authenticated by IP itself,
 - [What Is a Computer Network?](what-is-a-computer-network.md): nodes, links, layering, and packet switching (previous in this series)
 - [What Is a MAC Address?](what-is-a-mac-address.md): link-layer addressing and ARP
 - [What Is a Port?](what-is-a-port.md): addressing applications within a host
-- IPv4 vs IPv6 (planned): the two versions compared in depth
+- [IPv4 vs IPv6](../addressing/ipv4-vs-ipv6.md): the two versions compared in depth
 - Public vs Private IP (planned): NAT and carrier-grade NAT
 - Subnetting (planned): dividing networks and calculating address ranges
 - DHCP (planned): how hosts obtain addresses automatically
