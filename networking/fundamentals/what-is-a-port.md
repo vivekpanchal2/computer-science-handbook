@@ -144,7 +144,7 @@ A single server can run a website (443), an SSH daemon (22), and a database (543
 
 ### Port forwarding on a home router
 
-A home network shares one public IP address through NAT, so incoming connections have nowhere to go by default. **Port forwarding** tells the router to send traffic arriving on a chosen public port to a specific device and port inside the network, for example public port 8443 to `192.168.1.60:443`. Public vs Private IP (planned) explains how NAT uses ports to share one address.
+A home network shares one public IP address through NAT, so incoming connections have nowhere to go by default. **Port forwarding** tells the router to send traffic arriving on a chosen public port to a specific device and port inside the network, for example public port 8443 to `192.168.1.60:443`. [Public vs Private IP](../addressing/public-vs-private-ip.md) explains how NAT uses ports to share one address.
 
 ### "Address already in use"
 
@@ -279,7 +279,7 @@ TCP and UDP have separate port spaces.
 - [What Is a MAC Address?](what-is-a-mac-address.md): local network addressing (previous in this series)
 - [OSI Model](../architecture/osi-model.md): the layered model, where ports belong to the transport layer (next in this series)
 - TCP vs UDP (planned): the two transport protocols that use ports
-- Public vs Private IP (planned): how NAT uses ports to share one public address
+- [Public vs Private IP](../addressing/public-vs-private-ip.md): how NAT uses ports to share one public address
 - [What Is an IP Address?](what-is-an-ip-address.md#a-development-server-bound-to-the-wrong-address): binding to `127.0.0.1` versus `0.0.0.0`
 
 ## References and Further Reading

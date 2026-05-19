@@ -253,7 +253,7 @@ The two versions cannot communicate directly: a host that only has an IPv4 addre
 | `172.16.0.0` to `172.31.255.255` | `172.16.0.0/12` | 1,048,576 | Enterprises, container networks |
 | `192.168.0.0` to `192.168.255.255` | `192.168.0.0/16` | 65,536 | Home and small office networks |
 
-IPv6 has a similar concept, **unique local addresses (ULA)**, in `fc00::/7` ([RFC 4193](https://www.rfc-editor.org/rfc/rfc4193)). In practice, ULAs use `fd00::/8` with a randomly generated 40-bit identifier, which makes collisions between organizations unlikely. Public and private addressing, NAT, and carrier-grade NAT are covered in Public vs Private IP (planned).
+IPv6 has a similar concept, **unique local addresses (ULA)**, in `fc00::/7` ([RFC 4193](https://www.rfc-editor.org/rfc/rfc4193)). In practice, ULAs use `fd00::/8` with a randomly generated 40-bit identifier, which makes collisions between organizations unlikely. Public and private addressing, NAT, and carrier-grade NAT are covered in [Public vs Private IP](../addressing/public-vs-private-ip.md).
 
 ### Special-purpose IPv4 ranges
 
@@ -600,7 +600,7 @@ The source field is written by the sender and is not authenticated by IP itself,
 - [What Is a MAC Address?](what-is-a-mac-address.md): link-layer addressing and ARP
 - [What Is a Port?](what-is-a-port.md): addressing applications within a host
 - [IPv4 vs IPv6](../addressing/ipv4-vs-ipv6.md): the two versions compared in depth
-- Public vs Private IP (planned): NAT and carrier-grade NAT
+- [Public vs Private IP](../addressing/public-vs-private-ip.md): NAT and carrier-grade NAT
 - Subnetting (planned): dividing networks and calculating address ranges
 - DHCP (planned): how hosts obtain addresses automatically
 - DNS (planned): how names are translated into IP addresses
