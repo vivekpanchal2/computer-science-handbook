@@ -74,4 +74,4 @@ Modified: false
 
 ---
 
-**Previous:** [Hashing and Password Storage](hashing-and-password-storage.md) · **Next:** How TLS Works (planned)
+**Previous:** [Hashing and Password Storage](hashing-and-password-storage.md) · **Next:** [How TLS Works](how-tls-works.md)

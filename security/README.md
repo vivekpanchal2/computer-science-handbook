@@ -8,7 +8,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 
 ## Status
 
-**In progress.** Three notes are available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
+**In progress.** Four notes are available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
 
 ## Learning Roadmap
 
@@ -17,7 +17,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 | 1 | [Symmetric vs Asymmetric Encryption](cryptography/symmetric-vs-asymmetric-encryption.md) | Cryptography |
 | 2 | [Hashing and Password Storage](cryptography/hashing-and-password-storage.md) | Cryptography |
 | 3 | [Digital Signatures and Certificates](cryptography/digital-signatures-and-certificates.md) | Cryptography |
-| 4 | How TLS Works (planned) | Cryptography |
+| 4 | [How TLS Works](cryptography/how-tls-works.md) | Cryptography |
 | 5 | Authentication Factors and MFA (planned) | Identity and Access |
 | 6 | Principle of Least Privilege (planned) | Identity and Access |
 | 7 | Secrets Management (planned) | Identity and Access |
@@ -32,7 +32,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 - [Symmetric vs Asymmetric Encryption](cryptography/symmetric-vs-asymmetric-encryption.md)
 - [Hashing and Password Storage](cryptography/hashing-and-password-storage.md)
 - [Digital Signatures and Certificates](cryptography/digital-signatures-and-certificates.md)
-- How TLS Works (planned)
+- [How TLS Works](cryptography/how-tls-works.md)
 
 ### Identity and access
 
