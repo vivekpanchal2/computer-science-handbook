@@ -104,7 +104,7 @@ Applying a bitwise **AND** between the address and the mask keeps the network bi
 | Usable host addresses | `192.168.1.1` to `192.168.1.254` | 2^8 − 2 = 254 addresses for interfaces |
 | Total addresses | 256 | 2^8, because there are 8 host bits |
 
-The network and broadcast addresses are traditionally not assigned to hosts, which is why a `/24` has 254 usable addresses rather than 256. Exceptions exist: `/31` networks for point-to-point links ([RFC 3021](https://www.rfc-editor.org/rfc/rfc3021)) and `/32` single-address routes. Calculating ranges for other prefix lengths is covered in the subnetting document (planned).
+The network and broadcast addresses are traditionally not assigned to hosts, which is why a `/24` has 254 usable addresses rather than 256. Exceptions exist: `/31` networks for point-to-point links ([RFC 3021](https://www.rfc-editor.org/rfc/rfc3021)) and `/32` single-address routes. Calculating ranges for other prefix lengths is covered in the [subnetting document](../addressing/subnetting.md).
 
 ### IPv6 addresses
 
@@ -601,7 +601,7 @@ The source field is written by the sender and is not authenticated by IP itself,
 - [What Is a Port?](what-is-a-port.md): addressing applications within a host
 - [IPv4 vs IPv6](../addressing/ipv4-vs-ipv6.md): the two versions compared in depth
 - [Public vs Private IP](../addressing/public-vs-private-ip.md): NAT and carrier-grade NAT
-- Subnetting (planned): dividing networks and calculating address ranges
+- [Subnetting](../addressing/subnetting.md): dividing networks and calculating address ranges
 - DHCP (planned): how hosts obtain addresses automatically
 - DNS (planned): how names are translated into IP addresses
 

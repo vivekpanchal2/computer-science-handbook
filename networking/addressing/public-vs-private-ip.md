@@ -139,7 +139,7 @@ sudo iptables -t nat -A POSTROUTING -s 192.168.1.0/24 -o wan0 -j MASQUERADE
 - [IPv4 vs IPv6](ipv4-vs-ipv6.md) covers IPv6 coexistence and NAT64.
 - [What Is a Port?](../fundamentals/what-is-a-port.md) explains how port numbers identify application endpoints.
 - [What Is an IP Address?](../fundamentals/what-is-an-ip-address.md) explains prefix notation and special ranges.
-- Subnetting (planned) covers how to calculate private address ranges and boundaries.
+- [Subnetting](subnetting.md) covers how to calculate private address ranges and boundaries.
 
 ## References and Further Reading
 
@@ -153,4 +153,4 @@ sudo iptables -t nat -A POSTROUTING -s 192.168.1.0/24 -o wan0 -j MASQUERADE
 
 ---
 
-**Previous:** [IPv4 vs IPv6](ipv4-vs-ipv6.md) · **Next:** Subnetting (planned)
+**Previous:** [IPv4 vs IPv6](ipv4-vs-ipv6.md) · **Next:** [Subnetting](subnetting.md)
