@@ -68,7 +68,7 @@ Different password: false
 
 ## Related Concepts
 
-- Authentication Factors and MFA (planned) explains controls beyond a password.
+- [Authentication Factors and MFA](../identity-and-access/authentication-factors-and-mfa.md) explains controls beyond a password.
 - Secrets Management (planned) explains custody and rotation for application secrets.
 
 ## References and Further Reading

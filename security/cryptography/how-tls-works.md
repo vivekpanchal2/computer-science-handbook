@@ -71,4 +71,4 @@ Ephemeral key agreement in a full handshake provides forward secrecy when the ep
 
 ---
 
-**Previous:** [Digital Signatures and Certificates](digital-signatures-and-certificates.md) · **Next:** Authentication Factors and MFA (planned)
+**Previous:** [Digital Signatures and Certificates](digital-signatures-and-certificates.md) · **Next:** [Authentication Factors and MFA](../identity-and-access/authentication-factors-and-mfa.md)
