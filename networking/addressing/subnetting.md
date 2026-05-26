@@ -161,7 +161,7 @@ Expected output from the Python example. The address ranges, subdivision, and su
 - [What Is an IP Address?](../fundamentals/what-is-an-ip-address.md) introduces address structure and routing decisions.
 - [Public vs Private IP](public-vs-private-ip.md) explains address allocation and scope.
 - [IPv4 vs IPv6](ipv4-vs-ipv6.md) compares configuration and forwarding behavior.
-- DHCP (planned) covers automatic assignment of addresses from a subnet.
+- [DHCP](dhcp.md) covers automatic assignment of addresses from a subnet.
 
 ## References and Further Reading
 
@@ -173,4 +173,4 @@ Expected output from the Python example. The address ranges, subdivision, and su
 
 ---
 
-**Previous:** [Public vs Private IP](public-vs-private-ip.md) · **Next:** DHCP (planned)
+**Previous:** [Public vs Private IP](public-vs-private-ip.md) · **Next:** [DHCP](dhcp.md)

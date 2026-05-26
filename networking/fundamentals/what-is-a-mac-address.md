@@ -31,7 +31,7 @@ The original Ethernet was a single shared cable. Every frame transmitted on it r
 
 That design still matters today, for three reasons:
 
-- **Local delivery needs no configuration.** A brand-new device can send and receive frames before it has an IP address. This is how a device asks for an address with DHCP (planned) in the first place.
+- **Local delivery needs no configuration.** A brand-new device can send and receive frames before it has an IP address. This is how a device asks for an address with [DHCP](../addressing/dhcp.md) in the first place.
 - **The link layer is independent of the network layer.** Ethernet carries IPv4, IPv6, ARP, and other protocols. Each needs to reach a device on the local network, and MAC addresses provide that service to all of them.
 - **Switches need a stable key.** A switch forwards frames by looking up the destination MAC address in a table, which is far simpler and faster than understanding every protocol a frame might carry.
 
@@ -328,7 +328,7 @@ Some IPv6 interface identifiers were derived from the MAC address, but most mode
 - [What Is an IP Address?](what-is-an-ip-address.md): the end-to-end address that MAC addresses complement (previous in this series)
 - [What Is a Port?](what-is-a-port.md): addressing applications on a host (next in this series)
 - Routers and Switches (planned): how forwarding devices use MAC and IP addresses
-- DHCP (planned): how a device uses its MAC address to obtain an IP address
+- [DHCP](../addressing/dhcp.md): how a device uses its MAC address to obtain an IP address
 - [OSI Model](../architecture/osi-model.md): where the data link layer fits
 
 ## References and Further Reading

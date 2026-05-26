@@ -35,7 +35,7 @@ flowchart TD
     N --> O["15. How the internet works"]
 
     classDef available fill:#d4edda,stroke:#28a745,color:#155724
-    class A,B,C,D,E,F,G,H,I available
+    class A,B,C,D,E,F,G,H,I,J available
 ```
 
 Green topics are available. The rest are planned.
@@ -51,7 +51,7 @@ Green topics are available. The rest are planned.
 | 7 | [IPv4 vs IPv6](addressing/ipv4-vs-ipv6.md) | Addressing | Why IPv6 exists and how the two versions differ | ✅ Available |
 | 8 | [Public vs Private IP](addressing/public-vs-private-ip.md) | Addressing | Private ranges, NAT, and carrier-grade NAT | ✅ Available |
 | 9 | [Subnetting](addressing/subnetting.md) | Addressing | CIDR, subnet masks, and calculating address ranges | ✅ Available |
-| 10 | DHCP | Addressing | How devices get an address automatically | Planned |
+| 10 | [DHCP](addressing/dhcp.md) | Addressing | How devices get an address automatically | ✅ Available |
 | 11 | TCP vs UDP | Protocols | Reliable streams versus lightweight datagrams | Planned |
 | 12 | DNS | Protocols | How names like `example.com` become IP addresses | Planned |
 | 13 | HTTP vs HTTPS | Protocols | The web's protocol and how TLS secures it | Planned |
@@ -85,7 +85,7 @@ How addresses are structured, allocated, and assigned.
 - [IPv4 vs IPv6](addressing/ipv4-vs-ipv6.md)
 - [Public vs Private IP](addressing/public-vs-private-ip.md)
 - [Subnetting](addressing/subnetting.md)
-- DHCP (planned)
+- [DHCP](addressing/dhcp.md)
 
 ### Architecture
 

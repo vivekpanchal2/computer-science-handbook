@@ -135,7 +135,7 @@ Output from running the example with Node.js.
 - [TCP/IP Model](../protocols/tcp-ip-model.md) covers the internet layer and how it carries transports.
 - [What Is an IP Address?](../fundamentals/what-is-an-ip-address.md) covers addressing, prefixes, and reserved ranges.
 - [Public vs Private IP](public-vs-private-ip.md) covers NAT and address scope.
-- DHCP (planned) covers lease-based configuration and prefix delegation.
+- [DHCP](dhcp.md) covers lease-based configuration and prefix delegation.
 
 ## References and Further Reading
 
