@@ -35,7 +35,7 @@ flowchart TD
     N --> O["15. How the internet works"]
 
     classDef available fill:#d4edda,stroke:#28a745,color:#155724
-    class A,B,C,D,E,F,G,H,I,J available
+    class A,B,C,D,E,F,G,H,I,J,K available
 ```
 
 Green topics are available. The rest are planned.
@@ -52,7 +52,7 @@ Green topics are available. The rest are planned.
 | 8 | [Public vs Private IP](addressing/public-vs-private-ip.md) | Addressing | Private ranges, NAT, and carrier-grade NAT | ✅ Available |
 | 9 | [Subnetting](addressing/subnetting.md) | Addressing | CIDR, subnet masks, and calculating address ranges | ✅ Available |
 | 10 | [DHCP](addressing/dhcp.md) | Addressing | How devices get an address automatically | ✅ Available |
-| 11 | TCP vs UDP | Protocols | Reliable streams versus lightweight datagrams | Planned |
+| 11 | [TCP vs UDP](protocols/tcp-vs-udp.md) | Protocols | Reliable streams versus lightweight datagrams | ✅ Available |
 | 12 | DNS | Protocols | How names like `example.com` become IP addresses | Planned |
 | 13 | HTTP vs HTTPS | Protocols | The web's protocol and how TLS secures it | Planned |
 | 14 | Routers and Switches | Architecture | How traffic is forwarded inside and between networks | Planned |
@@ -74,7 +74,7 @@ The building blocks: what a network is and how devices and applications are iden
 The rules that devices follow to exchange data.
 
 - [TCP/IP Model](protocols/tcp-ip-model.md)
-- TCP vs UDP (planned)
+- [TCP vs UDP](protocols/tcp-vs-udp.md)
 - HTTP vs HTTPS (planned)
 - DNS (planned)
 

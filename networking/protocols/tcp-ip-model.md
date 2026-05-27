@@ -128,7 +128,7 @@ The transport layer delivers data between **applications** on the two hosts, usi
 - **TCP:** a reliable, ordered byte stream with flow control and congestion control.
 - **UDP:** individual datagrams with minimal overhead and no delivery guarantees.
 
-**QUIC** is a newer transport that runs over UDP and provides reliable, encrypted streams. It carries HTTP/3. The trade-offs are covered in TCP vs UDP (planned).
+**QUIC** is a newer transport that runs over UDP and provides reliable, encrypted streams. It carries HTTP/3. The trade-offs are covered in [TCP vs UDP](tcp-vs-udp.md).
 
 ### Application layer
 
@@ -249,7 +249,7 @@ TCP/IP was developed independently, and its protocols were running before the OS
 ICMP is carried in IP packets, but it is part of the internet layer: it reports on IP's own operation and is not used to carry application data.
 
 **"Applications always use TCP."**
-DNS, video calls, online games, and HTTP/3 all rely on UDP, as explained in TCP vs UDP (planned).
+DNS, video calls, online games, and HTTP/3 all rely on UDP, as explained in [TCP vs UDP](tcp-vs-udp.md).
 
 ## Advantages and Limitations
 
@@ -278,7 +278,7 @@ DNS, video calls, online games, and HTTP/3 all rely on UDP, as explained in TCP 
 
 - [OSI Model](../architecture/osi-model.md): the seven-layer reference model (previous in this series)
 - [IPv4 vs IPv6](../addressing/ipv4-vs-ipv6.md): the two versions of the internet layer (next in this series)
-- TCP vs UDP (planned): the transport layer in depth
+- [TCP vs UDP](tcp-vs-udp.md): the transport layer in depth
 - How the Internet Works (planned): the suite operating at global scale
 
 ## References and Further Reading

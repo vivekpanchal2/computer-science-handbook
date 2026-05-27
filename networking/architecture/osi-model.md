@@ -75,7 +75,7 @@ The network layer delivers **packets** between hosts on different networks. It p
 
 ### Layer 4: Transport
 
-The transport layer delivers data between **applications**, identified by [ports](../fundamentals/what-is-a-port.md). Depending on the protocol, it can add reliability, ordering, flow control, and congestion control (TCP), or provide minimal, fast delivery (UDP). See TCP vs UDP (planned).
+The transport layer delivers data between **applications**, identified by [ports](../fundamentals/what-is-a-port.md). Depending on the protocol, it can add reliability, ordering, flow control, and congestion control (TCP), or provide minimal, fast delivery (UDP). See [TCP vs UDP](../protocols/tcp-vs-udp.md).
 
 ### Layer 5: Session
 
