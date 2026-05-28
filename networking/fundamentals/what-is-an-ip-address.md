@@ -603,7 +603,7 @@ The source field is written by the sender and is not authenticated by IP itself,
 - [Public vs Private IP](../addressing/public-vs-private-ip.md): NAT and carrier-grade NAT
 - [Subnetting](../addressing/subnetting.md): dividing networks and calculating address ranges
 - [DHCP](../addressing/dhcp.md): how hosts obtain addresses automatically
-- DNS (planned): how names are translated into IP addresses
+- [DNS](../protocols/dns.md): how names are translated into IP addresses
 
 ## References and Further Reading
 

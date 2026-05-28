@@ -132,7 +132,7 @@ The transport layer delivers data between **applications** on the two hosts, usi
 
 ### Application layer
 
-The application layer contains the protocols applications use to talk to each other: HTTP and HTTPS (planned) for the web, DNS (planned) for names, SMTP and IMAP for email, and SSH for remote access. It also contains what OSI calls the session and presentation layers; TLS encryption, for example, is usually implemented as a library used by the application.
+The application layer contains the protocols applications use to talk to each other: HTTP and HTTPS (planned) for the web, [DNS](dns.md) for names, SMTP and IMAP for email, and SSH for remote access. It also contains what OSI calls the session and presentation layers; TLS encryption, for example, is usually implemented as a library used by the application.
 
 > [!NOTE]
 > Some textbooks, including Kurose and Ross, use a **five-layer** model that splits the link layer into *link* and *physical*. It is the same architecture, divided slightly differently.

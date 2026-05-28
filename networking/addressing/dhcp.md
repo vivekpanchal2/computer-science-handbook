@@ -186,7 +186,7 @@ Ethernet adapter Ethernet:
 - [Subnetting](subnetting.md) explains how DHCP pools fit within an address block.
 - [What Is a MAC Address?](../fundamentals/what-is-a-mac-address.md) covers ARP and link-layer identity.
 - [IPv4 vs IPv6](ipv4-vs-ipv6.md) compares neighbor discovery and address configuration.
-- DNS (planned) covers the resolver service configured by DHCP.
+- [DNS](../protocols/dns.md) covers the resolver service configured by DHCP.
 
 ## References and Further Reading
 

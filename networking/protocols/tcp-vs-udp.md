@@ -180,7 +180,7 @@ With a TCP stream, two writes of the same sizes could arrive in a single read or
 - [DHCP](../addressing/dhcp.md) shows how a protocol uses UDP before a client has a configured address.
 - [TCP/IP Model](tcp-ip-model.md) explains where transport fits in the internet stack.
 - [What Is a Port?](../fundamentals/what-is-a-port.md) covers application addressing and socket endpoints.
-- DNS (planned) covers an application protocol that uses both transports.
+- [DNS](dns.md) covers an application protocol that uses both transports.
 - HTTP vs HTTPS (planned) covers the HTTP versions and TLS in more depth.
 
 ## References and Further Reading
@@ -194,4 +194,4 @@ With a TCP stream, two writes of the same sizes could arrive in a single read or
 
 ---
 
-**Previous:** [DHCP](../addressing/dhcp.md) · **Next:** DNS (planned)
+**Previous:** [DHCP](../addressing/dhcp.md) · **Next:** [DNS](dns.md)
