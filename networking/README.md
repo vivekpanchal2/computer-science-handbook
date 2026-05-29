@@ -35,7 +35,7 @@ flowchart TD
     N --> O["15. How the internet works"]
 
     classDef available fill:#d4edda,stroke:#28a745,color:#155724
-    class A,B,C,D,E,F,G,H,I,J,K,L available
+    class A,B,C,D,E,F,G,H,I,J,K,L,M available
 ```
 
 Green topics are available. The rest are planned.
@@ -54,7 +54,7 @@ Green topics are available. The rest are planned.
 | 10 | [DHCP](addressing/dhcp.md) | Addressing | How devices get an address automatically | ✅ Available |
 | 11 | [TCP vs UDP](protocols/tcp-vs-udp.md) | Protocols | Reliable streams versus lightweight datagrams | ✅ Available |
 | 12 | [DNS](protocols/dns.md) | Protocols | How names like `example.com` become IP addresses | ✅ Available |
-| 13 | HTTP vs HTTPS | Protocols | The web's protocol and how TLS secures it | Planned |
+| 13 | [HTTP vs HTTPS](protocols/http-vs-https.md) | Protocols | The web's protocol and how TLS secures it | ✅ Available |
 | 14 | Routers and Switches | Architecture | How traffic is forwarded inside and between networks | Planned |
 | 15 | How the Internet Works | Architecture | ISPs, autonomous systems, BGP, and the path of a request | Planned |
 
@@ -75,7 +75,7 @@ The rules that devices follow to exchange data.
 
 - [TCP/IP Model](protocols/tcp-ip-model.md)
 - [TCP vs UDP](protocols/tcp-vs-udp.md)
-- HTTP vs HTTPS (planned)
+- [HTTP vs HTTPS](protocols/http-vs-https.md)
 - [DNS](protocols/dns.md)
 
 ### Addressing

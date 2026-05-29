@@ -181,7 +181,7 @@ With a TCP stream, two writes of the same sizes could arrive in a single read or
 - [TCP/IP Model](tcp-ip-model.md) explains where transport fits in the internet stack.
 - [What Is a Port?](../fundamentals/what-is-a-port.md) covers application addressing and socket endpoints.
 - [DNS](dns.md) covers an application protocol that uses both transports.
-- HTTP vs HTTPS (planned) covers the HTTP versions and TLS in more depth.
+- [HTTP vs HTTPS](http-vs-https.md) covers the HTTP versions and TLS in more depth.
 
 ## References and Further Reading
 

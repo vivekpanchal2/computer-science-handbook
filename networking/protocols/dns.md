@@ -183,7 +183,7 @@ www.example.com      A    300 Answer  198.51.100.7
 - [TCP vs UDP](tcp-vs-udp.md) compares the transports used by conventional DNS.
 - [DHCP](../addressing/dhcp.md) explains how a client can learn its resolver addresses.
 - [IPv4 vs IPv6](../addressing/ipv4-vs-ipv6.md) describes DNS64 and its role in reaching IPv4 services.
-- HTTP vs HTTPS (planned) covers the security and transport protocols used by web clients and DoH.
+- [HTTP vs HTTPS](http-vs-https.md) covers the security and transport protocols used by web clients and DoH.
 
 ## References and Further Reading
 
@@ -196,4 +196,4 @@ www.example.com      A    300 Answer  198.51.100.7
 
 ---
 
-**Previous:** [TCP vs UDP](tcp-vs-udp.md) · **Next:** HTTP vs HTTPS (planned)
+**Previous:** [TCP vs UDP](tcp-vs-udp.md) · **Next:** [HTTP vs HTTPS](http-vs-https.md)

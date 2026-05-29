@@ -87,7 +87,7 @@ The presentation layer ensures both sides interpret data the same way: character
 
 ### Layer 7: Application
 
-The application layer provides network services to software: web browsing (HTTP (planned)), name resolution ([DNS](../protocols/dns.md)), email (SMTP, IMAP), and remote login (SSH). It is not the application itself, but the protocols an application uses to communicate.
+The application layer provides network services to software: web browsing ([HTTP](../protocols/http-vs-https.md)), name resolution ([DNS](../protocols/dns.md)), email (SMTP, IMAP), and remote login (SSH). It is not the application itself, but the protocols an application uses to communicate.
 
 > [!NOTE]
 > In the TCP/IP world, Layers 5 and 6 rarely exist as separate protocols. Their functions are usually implemented inside the application or its libraries. For example, TLS provides encryption (a presentation function) and session resumption (a session function), and HTTP handles content encoding itself.
