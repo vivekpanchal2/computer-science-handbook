@@ -183,7 +183,7 @@ For example, if `ping 8.8.8.8` works but `curl https://example.com` fails with "
 
 The layer numbers are a precise shorthand:
 
-- A **Layer 2 switch** forwards by MAC address. A **Layer 3 switch** can also route by IP address. See Routers and Switches (planned).
+- A **Layer 2 switch** forwards by MAC address. A **Layer 3 switch** can also route by IP address. See [Routers and Switches](routers-and-switches.md).
 - A **Layer 4 load balancer** distributes connections based on IP addresses and ports without reading the content. A **Layer 7 load balancer** reads HTTP requests and can route by URL path, host name, or headers.
 - A **Layer 3/4 DDoS attack** floods a network with packets or connection attempts. A **Layer 7 DDoS attack** sends valid-looking HTTP requests that are expensive for the server to answer.
 - A **packet-filtering firewall** decides using Layer 3 and 4 information. A **web application firewall** inspects Layer 7 content.
@@ -241,7 +241,7 @@ Intermediate devices only process the layers they need: switches up to Layer 2, 
 - [What Is a Port?](../fundamentals/what-is-a-port.md): addressing at the transport layer (previous in this series)
 - [TCP/IP Model](../protocols/tcp-ip-model.md): the four-layer architecture the internet actually uses (next in this series)
 - [What Is a Computer Network?](../fundamentals/what-is-a-computer-network.md#layering-dividing-the-problem): layering and encapsulation from first principles
-- Routers and Switches (planned): Layer 2 and Layer 3 devices in depth
+- [Routers and Switches](routers-and-switches.md): Layer 2 and Layer 3 devices in depth
 
 ## References and Further Reading
 

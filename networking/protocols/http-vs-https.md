@@ -190,4 +190,4 @@ Verified peername: example.com
 
 ---
 
-**Previous:** [DNS](dns.md) · **Next:** Routers and Switches (planned)
+**Previous:** [DNS](dns.md) · **Next:** [Routers and Switches](../architecture/routers-and-switches.md)
