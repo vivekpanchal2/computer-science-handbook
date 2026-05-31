@@ -178,7 +178,7 @@ Verified peername: example.com
 - [DNS](dns.md) explains name resolution, encrypted DNS, and HTTPS service records.
 - [TCP vs UDP](tcp-vs-udp.md) explains the transport and handshake timing for HTTP connections.
 - [What Is a Port?](../fundamentals/what-is-a-port.md) covers application endpoints and port numbers.
-- How the Internet Works (planned) follows a page load across the network.
+- [How the Internet Works](../architecture/how-the-internet-works.md) follows a page load across the network.
 
 ## References and Further Reading
 

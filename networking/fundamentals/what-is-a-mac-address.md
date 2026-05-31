@@ -239,7 +239,7 @@ macOS:
 ```console
 $ ifconfig en0 ether
 en0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
-	ether 3c:22:fb:91:5e:07
+    ether 3c:22:fb:91:5e:07
 ```
 
 ### Show the ARP cache

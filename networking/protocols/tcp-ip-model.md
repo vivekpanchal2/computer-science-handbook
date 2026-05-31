@@ -279,7 +279,7 @@ DNS, video calls, online games, and HTTP/3 all rely on UDP, as explained in [TCP
 - [OSI Model](../architecture/osi-model.md): the seven-layer reference model (previous in this series)
 - [IPv4 vs IPv6](../addressing/ipv4-vs-ipv6.md): the two versions of the internet layer (next in this series)
 - [TCP vs UDP](tcp-vs-udp.md): the transport layer in depth
-- How the Internet Works (planned): the suite operating at global scale
+- [How the Internet Works](../architecture/how-the-internet-works.md): the suite operating at global scale
 
 ## References and Further Reading
 

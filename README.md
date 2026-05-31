@@ -26,7 +26,7 @@ The objectives are to:
 
 | Category | What it covers | Status |
 | --- | --- | --- |
-| [Networking](networking/) | How data moves between machines: addressing, protocols, and network architecture | In progress |
+| [Networking](networking/) | How data moves between machines: addressing, protocols, and network architecture | Complete |
 | [Backend](backend/) | Server-side application development: APIs, authentication, concurrency, and caching | Planned |
 | [Databases](databases/) | Data storage and retrieval: data models, indexing, transactions, and replication | Planned |
 | [System Design](system-design/) | Designing large-scale systems: scalability, availability, and trade-offs | Planned |
@@ -35,7 +35,7 @@ The objectives are to:
 | [Security](security/) | Protecting systems and data: cryptography, authentication, and common vulnerabilities | Planned |
 | [Programming Concepts](programming-concepts/) | Language-independent foundations: memory, concurrency, type systems, and paradigms | Planned |
 
-**Networking** is the first category in development. Start with its [learning roadmap](networking/README.md#learning-roadmap), or go straight to the first document: [What Is a Computer Network?](networking/fundamentals/what-is-a-computer-network.md)
+**Networking** is the first fully documented category. Start with its [learning roadmap](networking/README.md#learning-roadmap), or go straight to the first document: [What Is a Computer Network?](networking/fundamentals/what-is-a-computer-network.md)
 
 ## Documentation Principles
 

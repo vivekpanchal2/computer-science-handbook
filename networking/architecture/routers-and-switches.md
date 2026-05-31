@@ -170,7 +170,7 @@ $ ip route get 198.51.100.7
 - [What Is an IP Address?](../fundamentals/what-is-an-ip-address.md) walks through host and router decisions at each hop.
 - [Subnetting](../addressing/subnetting.md) explains IP prefix boundaries and route summaries.
 - [OSI Model](osi-model.md) describes the Layer 2 and Layer 3 responsibilities.
-- How the Internet Works (planned) covers routing between independently operated networks.
+- [How the Internet Works](how-the-internet-works.md) covers routing between independently operated networks.
 
 ## References and Further Reading
 
@@ -182,4 +182,4 @@ $ ip route get 198.51.100.7
 
 ---
 
-**Previous:** [HTTP vs HTTPS](../protocols/http-vs-https.md) · **Next:** How the Internet Works (planned)
+**Previous:** [HTTP vs HTTPS](../protocols/http-vs-https.md) · **Next:** [How the Internet Works](how-the-internet-works.md)

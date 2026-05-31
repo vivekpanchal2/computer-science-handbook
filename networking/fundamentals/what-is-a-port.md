@@ -99,9 +99,8 @@ Port 0 is reserved. Asking the OS to bind to port 0 means "choose any free port 
 
 > [!NOTE]
 > **Implementation-specific:** The range an OS actually uses for ephemeral ports varies. Linux defaults to 32768 to 60999 (set by `net.ipv4.ip_local_port_range`), while Windows and macOS use 49152 to 65535 by default.
-
-> [!NOTE]
-> **Implementation-specific:** On Linux and other Unix-like systems, binding to a port below 1024 traditionally requires root privileges, or on Linux the `CAP_NET_BIND_SERVICE` capability. This is why development servers often use ports such as 3000 or 8080. Some systems, including recent macOS versions, have relaxed this rule.
+>
+> On Linux and other Unix-like systems, binding to a port below 1024 traditionally requires root privileges, or on Linux the `CAP_NET_BIND_SERVICE` capability. This is why development servers often use ports such as 3000 or 8080. Some systems, including recent macOS versions, have relaxed this rule.
 
 ## Well-Known Ports
 
