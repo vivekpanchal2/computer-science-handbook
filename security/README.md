@@ -8,7 +8,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 
 ## Status
 
-**In progress.** Five notes are available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
+**In progress.** Six notes are available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
 
 ## Learning Roadmap
 
@@ -19,7 +19,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 | 3 | [Digital Signatures and Certificates](cryptography/digital-signatures-and-certificates.md) | Cryptography |
 | 4 | [How TLS Works](cryptography/how-tls-works.md) | Cryptography |
 | 5 | [Authentication Factors and MFA](identity-and-access/authentication-factors-and-mfa.md) | Identity and Access |
-| 6 | Principle of Least Privilege (planned) | Identity and Access |
+| 6 | [Principle of Least Privilege](identity-and-access/principle-of-least-privilege.md) | Identity and Access |
 | 7 | Secrets Management (planned) | Identity and Access |
 | 8 | Firewalls (planned) | Network Security |
 | 9 | VPNs (planned) | Network Security |
@@ -37,7 +37,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 ### Identity and access
 
 - [Authentication Factors and MFA](identity-and-access/authentication-factors-and-mfa.md)
-- Principle of Least Privilege (planned)
+- [Principle of Least Privilege](identity-and-access/principle-of-least-privilege.md)
 - Secrets Management (planned)
 
 ### Web application security

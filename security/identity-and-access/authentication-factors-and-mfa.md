@@ -69,7 +69,7 @@ An MFA check establishes identity at a point in time. The resulting session stil
 
 - [Hashing and Password Storage](../cryptography/hashing-and-password-storage.md) covers the password verifier.
 - [Digital Signatures and Certificates](../cryptography/digital-signatures-and-certificates.md) explains public-key signatures.
-- Principle of Least Privilege (planned) explains how the service limits actions after authentication.
+- [Principle of Least Privilege](principle-of-least-privilege.md) explains how the service limits actions after authentication.
 
 ## References and Further Reading
 
@@ -78,4 +78,4 @@ An MFA check establishes identity at a point in time. The resulting session stil
 
 ---
 
-**Previous:** [How TLS Works](../cryptography/how-tls-works.md) · **Next:** Principle of Least Privilege (planned)
+**Previous:** [How TLS Works](../cryptography/how-tls-works.md) · **Next:** [Principle of Least Privilege](principle-of-least-privilege.md)
