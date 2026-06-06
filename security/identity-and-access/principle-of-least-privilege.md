@@ -54,7 +54,7 @@ Add checks for missing policy data, expired grants, and cross-environment access
 ## Related Concepts
 
 - [Authentication Factors and MFA](authentication-factors-and-mfa.md) covers how the system establishes identity.
-- Secrets Management (planned) covers restricted access to workload credentials.
+- [Secrets Management](secrets-management.md) covers restricted access to workload credentials.
 - Firewalls (planned) applies similarly explicit policy to network traffic.
 
 ## References and Further Reading
@@ -64,4 +64,4 @@ Add checks for missing policy data, expired grants, and cross-environment access
 
 ---
 
-**Previous:** [Authentication Factors and MFA](authentication-factors-and-mfa.md) · **Next:** Secrets Management (planned)
+**Previous:** [Authentication Factors and MFA](authentication-factors-and-mfa.md) · **Next:** [Secrets Management](secrets-management.md)
