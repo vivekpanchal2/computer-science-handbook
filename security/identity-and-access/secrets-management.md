@@ -64,4 +64,4 @@ An exposed secret requires containment. Depending on its scope, revocation may h
 
 ---
 
-**Previous:** [Principle of Least Privilege](principle-of-least-privilege.md) · **Next:** Firewalls (planned)
+**Previous:** [Principle of Least Privilege](principle-of-least-privilege.md) · **Next:** [Firewalls](../network-security/firewalls.md)
