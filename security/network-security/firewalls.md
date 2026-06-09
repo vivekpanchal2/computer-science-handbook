@@ -60,4 +60,4 @@ Test permitted requests, denied requests, and replies. Include the control traff
 
 ---
 
-**Previous:** [Secrets Management](../identity-and-access/secrets-management.md) · **Next:** VPNs (planned)
+**Previous:** [Secrets Management](../identity-and-access/secrets-management.md) · **Next:** [VPNs](vpns.md)

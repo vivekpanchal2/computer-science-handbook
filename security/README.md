@@ -8,7 +8,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 
 ## Status
 
-**In progress.** Eight notes are available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
+**In progress.** Nine notes are available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
 
 ## Learning Roadmap
 
@@ -22,7 +22,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 | 6 | [Principle of Least Privilege](identity-and-access/principle-of-least-privilege.md) | Identity and Access |
 | 7 | [Secrets Management](identity-and-access/secrets-management.md) | Identity and Access |
 | 8 | [Firewalls](network-security/firewalls.md) | Network Security |
-| 9 | VPNs (planned) | Network Security |
+| 9 | [VPNs](network-security/vpns.md) | Network Security |
 | 10 | Same-Origin Policy and CORS (planned) | Web Application Security |
 
 ## Topics by Section
@@ -51,7 +51,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 ### Network security
 
 - [Firewalls](network-security/firewalls.md)
-- VPNs (planned)
+- [VPNs](network-security/vpns.md)
 - Denial-of-service attacks and mitigation (planned)
 
 ## Recommended Background
