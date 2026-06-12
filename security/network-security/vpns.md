@@ -62,4 +62,4 @@ Encapsulation consumes space on the outer link, so the inner path can have a sma
 
 ---
 
-**Previous:** [Firewalls](firewalls.md) · **Next:** Same-Origin Policy and CORS (planned)
+**Previous:** [Firewalls](firewalls.md) · **Next:** [Same-Origin Policy and CORS](../web-application-security/same-origin-policy-and-cors.md)

@@ -8,7 +8,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 
 ## Status
 
-**In progress.** Nine notes are available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
+**In progress.** Ten notes are available. Further topics are marked as planned. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the documentation standard.
 
 ## Learning Roadmap
 
@@ -23,7 +23,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 | 7 | [Secrets Management](identity-and-access/secrets-management.md) | Identity and Access |
 | 8 | [Firewalls](network-security/firewalls.md) | Network Security |
 | 9 | [VPNs](network-security/vpns.md) | Network Security |
-| 10 | Same-Origin Policy and CORS (planned) | Web Application Security |
+| 10 | [Same-Origin Policy and CORS](web-application-security/same-origin-policy-and-cors.md) | Web Application Security |
 
 ## Topics by Section
 
@@ -45,7 +45,7 @@ Security is a property of the whole system, not a feature added at the end. The 
 - Injection attacks and SQL injection (planned)
 - Cross-site scripting (XSS) (planned)
 - Cross-site request forgery (CSRF) (planned)
-- Same-Origin Policy and CORS (planned)
+- [Same-Origin Policy and CORS](web-application-security/same-origin-policy-and-cors.md)
 - The OWASP Top 10 (planned)
 
 ### Network security
